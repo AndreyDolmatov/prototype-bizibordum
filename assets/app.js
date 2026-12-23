@@ -118,6 +118,12 @@
     modalBody = $('[data-modal-body]', modalRoot);
     modalRoot.addEventListener('click', (e) => {
       if (e.target.closest('[data-modal-dismiss]')) { closeModal(); return; }
+      const demo = e.target.closest('[data-demo-message]');
+      if (demo) {
+        e.preventDefault();
+        toast(demo.dataset.demoMessage || 'Раздел в разработке');
+        return;
+      }
       const switcher = e.target.closest('[data-modal-switch]');
       if (switcher) {
         e.preventDefault();
@@ -173,7 +179,7 @@
         `<div class="credit-info__item">${check}<div><b>Оформление онлайн</b><span>После подтверждения заказа менеджер пришлёт ссылку на оплату в Яндекс Кассе.</span></div></div>` +
         '</div>' +
         '<p class="modal-note">При оформлении заказа выберите способ оплаты «Онлайн-кредит» — менеджер поможет всё оформить.</p>' +
-        '<div class="modal-actions"><button class="btn btn-primary btn-lg btn-block" type="button" data-modal-switch="oneclick">Оформить заявку</button><a class="btn btn-secondary btn-lg btn-block" href="delivery.html">Условия доставки и оплаты</a></div>';
+        '<div class="modal-actions"><button class="btn btn-primary btn-lg btn-block" type="button" data-modal-switch="oneclick">Оформить заявку</button><a class="btn btn-secondary btn-lg btn-block" href="#" data-demo-message="Раздел «Доставка и оплата» в разработке">Условия доставки и оплаты</a></div>';
     }
     if (type === 'review' || type === 'review-photo') {
       const photo = type === 'review-photo';
