@@ -4402,3 +4402,12 @@ html { scroll-behavior: auto; }
   margin-left: 0;
   align-self: flex-start;
 }
+
+
+/* Mobile cart: hide floating bar, show checkout button inside summary like desktop */
+@media (max-width: 960px) {
+  .mobile-cart-bar { display: none !important; }
+  .cart-summary .btn-checkout { display: flex; }
+  body.has-mobile-bar { padding-bottom: 0; }
+  body.has-mobile-bar .toast { bottom: 24px; }
+}
