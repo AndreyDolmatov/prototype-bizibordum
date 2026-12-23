@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF0F1">
+  <title>Бизибордум — интернет-магазин бизибордов для будущих гениев | Редизайн-прототип</title>
+  <meta name="description" content="Редизайн главной страницы Бизибордум: бизиборды для дома и детских садов, оборудование для ДОУ и подрядчиков.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<div class="topbar">
+  <div class="container topbar__inner">
+    <a class="topbar__city" href="#" data-modal-open="city"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Москва</a>
+    <nav class="topbar__links" aria-label="Информация о магазине">
+      <a href="about.html">О нас</a>
+      <a href="guarantees.html">Гарантии</a>
+      <a href="delivery.html">Доставка и оплата</a>
+      <a href="blog.html">Блог</a>
+      <a href="contacts.html">Контакты</a>
+      <a class="topbar__reviews" href="reviews.html">Отзывы <span>242</span></a>
+      <a href="opt.html">Опт</a>
+    </nav>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-main">
+    <a class="logo" href="home.html" aria-label="Бизибордум — на главную">
+      <img src="assets/img/logo.svg" alt="Бизибордум" width="170" height="46">
+    </a>
+    <a class="cat-nav__catalog" href="catalog.html" data-catalog-toggle aria-expanded="false" aria-controls="catalog-mega"><svg class="icon cat-nav__catalog-icon cat-nav__catalog-icon--menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon cat-nav__catalog-icon cat-nav__catalog-icon--close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Каталог</a>
+    <form class="header-search" role="search" action="#" onsubmit="return false">
+      <label class="sr-only" for="search-desktop">Поиск по каталогу</label>
+      <div class="header-search__field">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="search-desktop" name="search" type="search" placeholder="Поиск: домик, кубики, доски…" autocomplete="off">
+        <button class="header-search__submit" type="submit" aria-label="Найти"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      </div>
+    </form>
+    <div class="header-phone">
+      <small>По будням с 9:00 до 18:00</small>
+      <a href="tel:+74951081141">+7 (495) 108-11-41</a>
+    </div>
+    <div class="header-actions">
+            <a class="header-action" href="#" data-viewed-toggle aria-controls="viewed-panel" aria-expanded="false" aria-label="Вы смотрели: пусто">
+        <span class="header-action__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg><span class="header-action__count" data-viewed-count hidden>0</span></span>
+      </a>
+      <a class="header-cart" href="cart.html" aria-label="Корзина: 1 товар, 4 990 рублей">
+        <span class="header-cart__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="header-cart__badge" data-cart-badge>1</span></span>
+        <span class="header-cart__total" data-cart-total>4 990 ₽</span>
+      </a>
+    </div>
+  </div>
+  <nav class="cat-nav" aria-label="Категории товаров">
+    <div class="container cat-nav__inner">
+      <a class="cat-nav__link cat-nav__link--dou" href="dou.html">Для ДОУ</a>
+      <a class="cat-nav__link" href="catalog.html">Все бизиборды</a>
+      <a class="cat-nav__link" href="domiki.html">Домики</a>
+      <a class="cat-nav__link" href="doski.html">Доски</a>
+      <a class="cat-nav__link" href="skladnye.html">Складные</a>
+      <a class="cat-nav__link" href="kubiki.html">Кубики</a>
+      <a class="cat-nav__link" href="detskim-uchrezhdeniyam.html">Детским учреждениям</a>
+      <a class="cat-nav__link" href="razvivayushchie-igry.html">Развивающие игры</a>
+    </div>
+  </nav>
+    <div class="catalog-mega" id="catalog-mega" data-catalog-menu aria-hidden="true">
+      <div class="container">
+        <div class="catalog-mega__grid">
+          <nav class="catalog-mega__col" aria-label="Категории каталога">
+            <div class="catalog-mega__group">
+              <a class="catalog-mega__title" href="domiki.html">Домики</a>
+              <ul class="catalog-mega__list">
+                <li><a href="#" data-demo-message="Раздел в разработке">Средние дома</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Маленькие домики</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Со светом</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Большие дома</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Разборные</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Бизидомики для мальчиков</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Бизидомики для девочек</a></li>
+              </ul>
+            </div>
+            <div class="catalog-mega__group">
+              <a class="catalog-mega__title" href="doski.html">Доски</a>
+              <ul class="catalog-mega__list">
+                <li><a href="#" data-demo-message="Раздел в разработке">С замочками</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Со светом</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">С пультом</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Маленькие доски</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Средние доски</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Большие доски</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Бизидоски для мальчиков</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Бизидоски для девочек</a></li>
+              </ul>
+            </div>
+          </nav>
+          <nav class="catalog-mega__col" aria-label="Категории каталога">
+            <div class="catalog-mega__group">
+              <a class="catalog-mega__title" href="kubiki.html">Кубики</a>
+              <ul class="catalog-mega__list">
+                <li><a href="#" data-demo-message="Раздел в разработке">Маленькие 10 см</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Средние 25 см</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Большие 30 см</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Бизикубы для мальчиков</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Бизикубы для девочек</a></li>
+              </ul>
+            </div>
+            <div class="catalog-mega__group catalog-mega__group--plain">
+              <a class="catalog-mega__title" href="personazhi.html">Персонажи</a>
+            </div>
+            <div class="catalog-mega__group catalog-mega__group--plain">
+              <a class="catalog-mega__title" href="skladnye.html">Складные</a>
+            </div>
+            <div class="catalog-mega__group catalog-mega__group--plain">
+              <a class="catalog-mega__title" href="myagkie-bizibordy.html">Мягкие бизиборды</a>
+            </div>
+          </nav>
+          <nav class="catalog-mega__col" aria-label="Категории каталога">
+            <div class="catalog-mega__group">
+              <a class="catalog-mega__title" href="detskim-uchrezhdeniyam.html">Детским учреждениям</a>
+              <ul class="catalog-mega__list">
+                <li><a href="#" data-demo-message="Раздел в разработке">Настенные модули</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Оформление стен</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Сенсорное оборудование</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Уличное оборудование</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Спорт и реабилитация</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Мебель</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Песочная терапия и аква-анимация</a></li>
+              </ul>
+            </div>
+            <div class="catalog-mega__group">
+              <a class="catalog-mega__title" href="razvivayushchie-igry.html">Развивающие игры</a>
+              <ul class="catalog-mega__list">
+                <li><a href="#" data-demo-message="Раздел в разработке">Сортеры</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Пазлы</a></li>
+              </ul>
+            </div>
+          </nav>
+          <nav class="catalog-mega__col" aria-label="Категории каталога">
+            <div class="catalog-mega__group">
+              <a class="catalog-mega__title" href="dou.html">Для ДОУ</a>
+              <ul class="catalog-mega__list">
+                <li><a href="#" data-demo-message="Раздел в разработке">Оборудование для ДОУ</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Оснащение ДОУ</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Оборудование для детских площадок</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Оснащение детских садов</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Оборудование для детского сада</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Игровое оборудование для детских площадок</a></li>
+                <li><a href="#" data-demo-message="Раздел в разработке">Игровое оборудование</a></li>
+              </ul>
+            </div>
+            <div class="catalog-mega__group catalog-mega__group--plain">
+              <a class="catalog-mega__title" href="catalog.html">Все бизиборды</a>
+            </div>
+            <div class="catalog-mega__group catalog-mega__group--plain">
+              <a class="catalog-mega__title" href="nastennye.html">Настенные</a>
+            </div>
+            <div class="catalog-mega__group catalog-mega__group--plain">
+              <a href="#" data-demo-message="Раздел в разработке" class="catalog-mega__title">Для детской комнаты</a>
+            </div>
+          </nav>
+          <aside class="catalog-mega__promo" aria-label="Полезные материалы">
+            <a href="#" data-demo-message="Раздел видеообзоров в разработке" class="catalog-promo catalog-promo--video">
+              <span class="catalog-promo__eyebrow">Смотрим</span>
+              <b>Видео<br>обзоры<br>на бизиборды</b>
+              <span class="catalog-promo__play" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7L8 5Z"/></svg></span>
+            </a>
+            <a class="catalog-promo catalog-promo--blog" href="blog.html">
+              <b>У нас есть блог!</b>
+              <span>Новости и полезные статьи<br>о бизибордах</span>
+              <span class="catalog-promo__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </aside>
+        </div>
+      </div>
+          <button class="catalog-mega__close" type="button" data-catalog-close-circle aria-label="Закрыть каталог"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  <div class="m-header">
+    <div class="container">
+      <div class="m-header__row">
+        <button class="burger" type="button" data-drawer-open aria-controls="mobile-drawer" aria-expanded="false" aria-label="Открыть меню"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        <a class="logo" href="home.html" aria-label="Бизибордум — на главную"><img src="assets/img/logo.svg" alt="Бизибордум" width="140" height="38"></a>
+        <div class="m-header-actions">
+                    <a class="icon-btn" href="#" data-viewed-toggle aria-controls="viewed-panel" aria-expanded="false" aria-label="Вы смотрели: пусто"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg><span class="header-cart__badge header-viewed__badge" data-viewed-count hidden>0</span></span></a>
+          <a class="icon-btn" href="cart.html" aria-label="Корзина: 1 товар"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="header-cart__badge" data-cart-badge>1</span></span></a>
+        </div>
+      </div>
+      <div class="m-search-row">
+        <form class="header-search" role="search" action="#" onsubmit="return false">
+          <label class="sr-only" for="search-mobile">Поиск по каталогу</label>
+          <div class="header-search__field">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="search-mobile" name="search" type="search" placeholder="Поиск: домик, кубики, доски…" autocomplete="off">
+            <button class="header-search__submit" type="submit" aria-label="Найти"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="catalog-scrim" data-catalog-close></div>
+
+<div class="scrim" data-scrim></div>
+<aside class="drawer" id="mobile-drawer" data-drawer aria-label="Мобильное меню" inert>
+  <div class="drawer__head">
+    <a class="logo" href="home.html" aria-label="Бизибордум — на главную"><img src="assets/img/logo.svg" alt="Бизибордум" width="130" height="38"></a>
+    <button class="icon-btn icon-btn--surface" type="button" data-drawer-close aria-label="Закрыть меню"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="drawer__body">
+    <p class="drawer__title">Для ДОУ и подрядчиков</p>
+    <nav aria-label="Оборудование для ДОУ">
+      <a class="drawer__link" href="dou.html">Готовые решения для детских зон <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="dou.html#dou-products">Развивающее оборудование для детских садов <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="dou.html">Детское игровое оборудование <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a href="dou.html" class="drawer__link">Оборудование для детских площадок <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+    </nav>
+    <p class="drawer__title">Каталог бизибордов</p>
+    <nav aria-label="Категории в мобильном меню">
+      <a class="drawer__link" href="domiki.html">Домики <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="kubiki.html">Кубики <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="doski.html">Доски <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="skladnye.html">Складные <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="myagkie-bizibordy.html">Мягкие <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="nastennye.html">Настенные <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="drawer__link" href="razvivayushchie-igry.html">Персонажи и детские пазлы <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+    </nav>
+    <p class="drawer__title">Покупателям</p>
+    <nav aria-label="Информация в мобильном меню">
+      <a class="drawer__link" href="reviews.html">Отзывы <span class="badge badge--rose">242</span></a>
+      <a class="drawer__link" href="delivery.html">Доставка и оплата</a>
+      <a class="drawer__link" href="guarantees.html">Гарантии и возврат</a>
+      <a class="drawer__link" href="about.html">О нас</a>
+      <a class="drawer__link" href="blog.html">Блог и события</a>
+      <a class="drawer__link" href="contacts.html">Контакты</a>
+    </nav>
+    <div class="drawer__contacts">
+      <a href="tel:+74951081141"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l1.5 4.5-2.2 1.6a12 12 0 0 0 5.6 5.6l1.6-2.2L20 15v4a1.5 1.5 0 0 1-1.7 1.5C10.5 19.6 4.4 13.5 3.5 5.7A1.5 1.5 0 0 1 5 4Z"/></svg>+7 (495) 108-11-41</a>
+      <small>По будням с 9:00 до 18:00 · Москва</small>
+    </div>
+    <a class="btn btn-primary btn-block drawer__cta" href="dou.html">Оборудование для ДОУ</a>
+  </div>
+</aside>
+
+<main id="main">
+      <section class="home-banner" aria-labelledby="hero-title">
+    <div class="container">
+      <h1 id="hero-title" class="sr-only">Бизиборды для будущих гениев — интернет-магазин Бизибордум</h1>
+      <div class="banner-carousel" data-banner-carousel role="region" aria-roledescription="карусель" aria-label="Акции и предложения">
+        <div class="banner-carousel__viewport">
+          <div class="banner-carousel__track" data-banner-track tabindex="0" aria-label="Баннеры: листайте стрелками или свайпом">
+            <a class="banner-slide banner-slide--promo" href="catalog.html" aria-label="Бизиборды — обожают малыши, выбирают родители. Посмотреть каталог">
+              <div class="promo-banner" data-promo-banner>
+                <img class="promo-banner__img" src="assets/img/hero-banner-2.jpg" alt="" width="2500" height="1639">
+                <div class="promo-banner__content">
+                  <span class="promo-tag promo-tag--fun" style="--rot:-3deg;--tag-delay:.35s">весело</span>
+                  <span class="promo-tag promo-tag--safe" style="--rot:6deg;--tag-delay:.55s">безопасно</span>
+                  <span class="promo-tag promo-tag--useful" style="--rot:-10deg;--tag-delay:.75s">полезно</span>
+                  <h2 class="promo-banner__title">
+                    <span class="promo-banner__line" style="--i:0"><span>Бизиборды –</span></span>
+                    <span class="promo-banner__line" style="--i:1"><span>обожают</span></span>
+                    <span class="promo-banner__line" style="--i:2"><span>малыши,</span></span>
+                    <span class="promo-banner__line" style="--i:3"><span>выбирают</span></span>
+                    <span class="promo-banner__line" style="--i:4"><span>родители</span></span>
+                  </h2>
+                  <span class="promo-banner__link">
+                    <span class="promo-banner__link-text">Посмотреть каталог</span>
+                    <svg class="icon promo-banner__link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                  </span>
+                </div>
+              </div>
+            </a>
+            <a href="#" data-demo-message="Раздел в разработке" class="banner-slide banner-slide--placeholder" aria-label="Баннеры в разработке — заглушка">
+              <div class="placeholder-banner" data-placeholder-banner>
+                <img class="placeholder-banner__glow" src="assets/img/placeholder-glow.svg" alt="" aria-hidden="true" width="2396" height="2396">
+                <img class="placeholder-banner__gear" src="assets/img/placeholder-gear.svg" alt="" aria-hidden="true" width="785" height="785">
+                <h2 class="placeholder-banner__title">
+                  <span class="placeholder-banner__title-line" style="--i:0"><span>Баннеры</span></span>
+                  <span class="placeholder-banner__title-line" style="--i:1"><span>в разработке</span></span>
+                </h2>
+                <svg class="placeholder-banner__stamp" viewBox="0 0 1450 420" aria-hidden="true">
+                  <g fill="none" stroke="#fff">
+                    <rect x="12" y="6" width="1426" height="408" stroke-width="5"/>
+                    <rect x="50" y="44" width="1350" height="332" stroke-width="48"/>
+                  </g>
+                  <text x="725" y="210" text-anchor="middle" dominant-baseline="central" fill="#fff" style="font-family: Onest, Rubik, Arial, sans-serif; font-weight: 900; font-size: 212px;" textLength="1190" lengthAdjust="spacingAndGlyphs">ЗАГЛУШКА</text>
+                </svg>
+              </div>
+            </a>
+          </div>
+        </div>
+        <button class="banner-arrow banner-arrow--prev" type="button" data-banner-prev aria-label="Предыдущий баннер"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+        <button class="banner-arrow banner-arrow--next" type="button" data-banner-next aria-label="Следующий баннер"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        <div class="banner-scrollbar" data-banner-bar aria-hidden="true"><span class="banner-scrollbar__thumb" data-banner-thumb></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="utp-row" id="guarantees" aria-label="Гарантии магазина">
+    <div class="container">
+      <div class="utp-row__grid">
+        <a href="#" data-demo-message="Раздел «Кешбэк» в разработке" class="utp-row__card">
+          <span class="utp-row__icon utp-row__icon--mint"><svg class="utp-row__glyph" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(2 1)" d="M 12.834028244018555 19.248889923095703 C 12.834028244018555 19.359346874058247 12.744485385715961 19.448890686035156 12.634028434753418 19.448890686035156 L 8.378497123718262 19.448890686035156 C 8.268040172755718 19.448890686035156 8.178497314453125 19.538434498012066 8.178497314453125 19.64889144897461 L 8.178497314453125 21.799999237060547 C 8.178497314453125 21.91045618802309 8.088954456150532 22 7.978497505187988 22 L 3.159289598464966 22 C 3.0488326475024223 22 2.959290027618408 21.91045618802309 2.959290027618408 21.799999237060547 L 2.959290027618408 19.64889144897461 C 2.959290027618408 19.538434498012066 2.869746930897236 19.448890686035156 2.7592899799346924 19.448890686035156 L 0.20000006258487701 19.448890686035156 C 0.08954311162233353 19.448890686035156 0 19.359346874058247 0 19.248889923095703 L 0 15.57029914855957 C 0 15.459842197597027 0.08954303711652756 15.370298385620117 0.19999998807907104 15.370298385620117 L 2.7592899799346924 15.370298385620117 C 2.869746930897236 15.370298385620117 2.959290027618408 15.280755527317524 2.959290027618408 15.17029857635498 L 2.959290027618408 14.737608909606934 C 2.959290027618408 14.62715195864439 2.869746930897236 14.537609100341797 2.7592899799346924 14.537609100341797 L 0.20000006258487701 14.537609100341797 C 0.08954311162233353 14.537609100341797 0 14.448066242039204 0 14.33760929107666 L 0 10.643104553222656 C 0 10.532647602260113 0.08954303711652756 10.44310474395752 0.19999998807907104 10.44310474395752 L 2.7592899799346924 10.44310474395752 C 2.869746930897236 10.44310474395752 2.959290027618408 10.353561885654926 2.959290027618408 10.243104934692383 L 2.959290027618408 0.1999993473291397 C 2.959290027618408 0.08954239636659622 3.0488331243395805 0 3.159290075302124 0 L 11.555322647094727 0 C 13.209811210632324 0 14.68162751197815 0.3076182007789612 15.96555233001709 0.922854483127594 C 17.24947714805603 1.5380907654762268 18.24112778902054 2.413211464881897 18.945720672607422 3.542912483215332 C 19.650313556194305 4.6779173612594604 20 5.956122875213623 20 7.388138294219971 C 20 9.594502687454224 19.227556943893433 11.339440703392029 17.687891006469727 12.617647171020508 C 16.14822506904602 13.895853638648987 14.06576156616211 14.537609100341797 11.450939178466797 14.537609100341797 L 8.378497123718262 14.537609100341797 C 8.268040172755718 14.537609100341797 8.178497314453125 14.62715195864439 8.178497314453125 14.737608909606934 L 8.178497314453125 15.17029857635498 C 8.178497314453125 15.280755527317524 8.268040172755718 15.370298385620117 8.378497123718262 15.370298385620117 L 12.634029388427734 15.370298385620117 C 12.744486339390278 15.370298385620117 12.834028244018555 15.459842197597027 12.834028244018555 15.57029914855957 L 12.834028244018555 19.248889923095703 Z M 8.178497314453125 10.44310474395752 L 11.372651100158691 10.44310474395752 C 13.590813875198364 10.44310474395752 14.702506065368652 9.435390710830688 14.702506065368652 7.419961452484131 C 14.702506065368652 6.433461904525757 14.425887703895569 5.637898147106171 13.867432594299316 5.03326940536499 C 13.314196705818176 4.42864066362381 12.5521919131279 4.121022503823042 11.59185791015625 4.110414981842041 L 8.37327766418457 4.110414981842041 C 8.262820713222027 4.110414981842041 8.173277854919434 4.199957840144634 8.173277854919434 4.310414791107178 L 8.173277854919434 10.437885284423828 C 8.173277854919434 10.440767948050052 8.175614650826901 10.44310474395752 8.178497314453125 10.44310474395752 Z"/></svg></span>
+          <div>
+            <h3>Гарантированный кешбэк</h3>
+            <p>Возвращаем до 300 ₽ кешбэком после покупки — приятная сдача с каждого вашего заказа!</p>
+          </div>
+        </a>
+        <a href="delivery.html" class="utp-row__card">
+          <span class="utp-row__icon utp-row__icon--rose"><svg class="utp-row__glyph" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(2.85 0)" d="M 0.7031816656914183 24 C 0.5860504839574401 24.000025022772206 0.47076906527063384 23.970783904194832 0.3678107538330822 23.91493320465088 C 0.2648524423955306 23.859082505106926 0.1774803242027449 23.77839259430766 0.11363177077867205 23.680193424224854 C 0.049783217354599216 23.581994254142046 0.011481877466386676 23.469398338347673 0.0022074422456595352 23.3526349067688 C -0.007066992975067606 23.235871475189924 0.01297947171777053 23.11864098161459 0.060525458591352777 23.01159381866455 L 5.262571912945628 11.292750120162964 L 2.030165917416895 11.292750120162964 C 1.9107887991986994 11.292758344650338 1.7933752702697787 11.26237247698009 1.6889889396140434 11.204455375671387 C 1.584602608958308 11.146538274362683 1.4966808167457286 11.062996689230204 1.4335088952315123 10.961704015731812 C 1.370336973717296 10.86041134223342 1.33399512471706 10.744702689349651 1.327907468044343 10.625480890274048 C 1.321819811371626 10.506259091198444 1.346186844939033 10.387450218200684 1.398712777402074 10.280249834060669 L 6.242306308188933 0.39374998211860657 C 6.300187695493731 0.27561962977051735 6.390047964814339 0.17609597370028496 6.501673052146686 0.1064908392727375 C 6.613298139479034 0.03688570484519005 6.74221120340065 -0.000009061066463145195 6.8737598058316145 1.669208105070652e-9 L 15.562509608002534 1.6692079385371983e-9 C 15.679938928436618 0.000026045058178658653 15.795492334286319 0.02945864573121071 15.898625436340119 0.0856120940297842 C 16.00175853839392 0.1417655423283577 16.089187368542085 0.22285189479589462 16.152934607111195 0.32147204875946045 C 16.216681845680306 0.4200922027230263 16.254717049323133 0.5331060625612736 16.263570361674184 0.6502011716365814 C 16.272423674025234 0.7672962807118893 16.251813457557347 0.8847443237900734 16.203619057847185 0.9918281435966492 L 12.426759872829427 9.37837529182434 L 17.593742865765606 9.37837529182434 C 17.74008153712298 9.378385836141888 17.882770828517415 9.424055529758334 18.00191927724718 9.509018182754517 C 18.121067725976943 9.593980835750699 18.210738161959465 9.714001771062613 18.258430005120303 9.852350950241089 C 18.30612184828114 9.990700129419565 18.30945919234888 10.140482671558857 18.267975807941596 10.280818462371826 C 18.226492423534314 10.421154253184795 18.142255600844617 10.545049684122205 18.027009017346483 10.635234117507935 L 1.1364474596444345 23.850656032562256 C 1.0128093731203556 23.947523318231106 0.8602473623377187 24.00011057820302 0.7031816656914183 24 Z"/></svg></span>
+          <div>
+            <h3>Быстрая доставка</h3>
+            <p>Отправляем максимально быстро — в день заказа, и доставляем по самой низкой цене.</p>
+          </div>
+        </a>
+        <a href="guarantees.html" class="utp-row__card">
+          <span class="utp-row__icon utp-row__icon--sun"><svg class="utp-row__glyph" viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><path transform="translate(3.75 0)" d="M 8.25 0 C 3.700500011444092 0 0 3.700500011444092 0 8.25 C 0 12.799499988555908 3.700500011444092 16.5 8.25 16.5 C 12.79800009727478 16.5 16.5 12.799499988555908 16.5 8.25 C 16.5 3.700500011444092 12.79800009727478 0 8.25 0 Z M 12.586499691009521 7.083000183105469 L 11.161499977111816 8.868000268936157 L 11.317500114440918 11.200500011444092 C 11.326311175245792 11.328541807830334 11.301949555054307 11.45669163018465 11.246769905090332 11.572568893432617 C 11.191590255126357 11.688446156680584 11.107457768172026 11.788133807480335 11.002500057220459 11.861999988555908 C 10.875174891203642 11.951706251129508 10.723252806812525 11.999902250146988 10.567500114440918 12 C 10.46850011497736 11.999999999999996 10.367999140173197 11.98050005827099 10.274999141693115 11.940000057220459 L 8.25 11.08050012588501 L 6.226500034332275 11.940000057220459 C 5.986500039696693 12.042000062763691 5.710500195622444 12.01349999383092 5.499000191688538 11.861999988555908 C 5.394538678228855 11.787659643217921 5.31078059412539 11.687886469066143 5.255657315254211 11.5721275806427 C 5.200534036383033 11.456368692219257 5.1758699510246515 11.328455451875925 5.184000134468079 11.200500011444092 L 5.34000027179718 8.868000268936157 L 3.914999842643738 7.083000183105469 C 3.755999844521284 6.885000184178352 3.709500392898917 6.619499780237675 3.789000391960144 6.377999782562256 C 3.868500391021371 6.136499784886837 4.065000459551811 5.9535001795738935 4.311000466346741 5.889000177383423 L 6.437999725341797 5.332500100135803 L 7.604999542236328 3.367499828338623 C 7.874999552965164 2.9114998430013657 8.624999843537807 2.9114998430013657 8.893499851226807 3.367499828338623 L 10.060499668121338 5.332500100135803 L 12.18899917602539 5.889000177383423 C 12.433499179780483 5.9535001795738935 12.62999996356666 6.137999787926674 12.710999965667725 6.377999782562256 C 12.791999967768788 6.617999777197838 12.743999686092138 6.8835001811385155 12.586499691009521 7.083000183105469 Z"/><path transform="translate(0 13.11)" d="M 3.5619448200067665 0 L 0.09994520594888134 6.010499954223633 C -0.05155479330597068 6.274499952793121 -0.02905479330598404 6.603000417351723 0.15544520445873233 6.843000411987305 C 0.3399452022234487 7.083000406622887 0.6504452044584385 7.19099965877831 0.9444451850867551 7.109999656677246 L 5.348444726128394 5.92650032043457 L 6.5199448855701165 10.33050012588501 C 6.597944884079954 10.623000115156174 6.845445308762884 10.84049956407398 7.145445301312126 10.880999565124512 C 7.17844529982199 10.883999565267004 7.212945276166377 10.885499954223633 7.244445274489978 10.885499954223633 C 7.376094536187063 10.88549660980948 7.505423765409553 10.850839756429195 7.619434530752962 10.785013675689697 C 7.73344529609637 10.7191875949502 7.82812074943929 10.624511562287807 7.893945380287833 10.510499954223633 L 11.168445381776005 4.843500137329102 C 7.914945645528479 4.56750013679266 5.118944739539575 2.6880000829696655 3.5619448200067665 0 Z M 23.90044403470353 6.010499954223633 L 20.43694414944452 0 C 18.881444299947166 2.6880000829696655 16.083944039178515 4.56750013679266 12.83044430293099 4.843500137329102 L 16.104943589163454 10.510499954223633 C 16.239943589163374 10.744499959051609 16.488944419157875 10.885499954223633 16.75444441021702 10.885499954223633 C 16.78594440854062 10.885499954223633 16.820443778594033 10.884000389138237 16.851943776917633 10.879500389099121 C 17.153443772447105 10.83900038804859 17.399444087979038 10.621499508619308 17.47894408388117 10.328999519348145 L 18.650444243322895 5.924999713897705 L 23.054443873771497 7.1085004806518555 C 23.348443854399815 7.189500482752919 23.657443887182183 7.081499800086021 23.84344387675126 6.8414998054504395 C 24.029443866320335 6.602999813854694 24.05044403097815 6.274499954793121 23.90044403470353 6.010499954223633 Z"/></g></svg></span>
+          <div>
+            <h3>Обмен и возврат без хлопот</h3>
+            <p>Обмен и возврат без лишних вопросов — плюс расширенная гарантия на все бизиборды!</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dou-section" id="dou" aria-labelledby="dou-title">
+    <div class="container">
+      <div class="dou-head">
+        <h2 id="dou-title">Детское игровое оборудование для организаций и подрядчиков</h2>
+        <p>Готовые решения и изделия на заказ с гарантией качества</p>
+      </div>
+      <div class="dou-grid dou-grid--wide">
+        <a href="dou.html" class="dou-tile dou-tile--orange">
+          <img class="dou-tile__img" src="assets/img/dou-equipment-1.jpg" alt="" loading="lazy">
+          <span class="dou-tile__title">Развивающее<br>оборудование для<br>детских садов</span>
+          <span class="dou-tile__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg></span>
+        </a>
+        <a href="dou.html" class="dou-tile dou-tile--rose">
+          <img class="dou-tile__img" src="assets/img/dou-equipment-2.jpg" alt="" loading="lazy">
+          <span class="dou-tile__title">Готовые решения<br>для детских зон<br>и пространств</span>
+          <span class="dou-tile__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg></span>
+        </a>
+        <a href="dou.html" class="dou-tile dou-tile--purple">
+          <img class="dou-tile__img" src="assets/img/dou-equipment-3.jpg" alt="" loading="lazy">
+          <span class="dou-tile__title">Детское<br>игровое<br>оборудование</span>
+          <span class="dou-tile__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg></span>
+        </a>
+        <a href="dou.html" class="dou-tile dou-tile--green">
+          <img class="dou-tile__img" src="assets/img/dou-equipment-4.jpg" alt="" loading="lazy">
+          <span class="dou-tile__title">Оборудование<br>для детских<br>площадок</span>
+          <span class="dou-tile__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M17 7H8M17 7v9"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="hits" aria-labelledby="hits-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="hits-title">Выбор покупателей</h2>
+          <p>Бизиборды, которые чаще всего выбирают родители и педагоги.</p>
+        </div>
+        <div class="section-head__right">
+          <div class="shelf-nav"><button class="shelf-btn shelf-btn--prev" type="button" data-shelf-prev aria-label="Предыдущие товары"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="shelf-btn" type="button" data-shelf-next aria-label="Следующие товары"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+        </div>
+      </div>
+      <div class="shelf-wrap"><div class="shelf" data-shelf>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0506-952x952.jpg" alt="Бизиборд домик Смайлики на ферме со светом 29х35 см" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>5</b><span>· 6 отзывов</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик Смайлики на ферме со светом 29х35 см</a></h3>
+            <p class="product-card__meta">29х35 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик смайлики на ферме…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0507-460x460.jpg" alt="Бизиборд домик развивающий смайлики на аттракционе со светом" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>5</b><span>· 3 отзыва</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик развивающий смайлики на аттракционе со светом</a></h3>
+            <p class="product-card__meta">30х35 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик развивающий смайл…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/ksd25pets-460x460.jpg" alt="Мягкий бизиборд домик - домашние животные 20х25 см (к-06)" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкий бизиборд домик - домашние животные 20х25 см (к-06)</a></h3>
+            <p class="product-card__meta">20х20х25 см · в разобранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">3 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="3490" data-name="Мягкий бизиборд домик - домашние…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/ninfesp215-460x460.jpg" alt="Мега набор развивающих пазлов половинок (6+1 в подарок)" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>5</b><span>· 1 отзыв</span></div>
+            <h3 class="product-card__title"><a href="product.html">Мега набор развивающих пазлов половинок (6+1 в подарок)</a></h3>
+            <p class="product-card__meta">10,5х10,5 см · 1 сторона</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">2 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="2990" data-name="Мега набор развивающих пазлов по…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/k21-460x460.jpg" alt="Мягкий бизиборд мячик колобок макси (к-21)" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкий бизиборд мячик колобок макси (к-21)</a></h3>
+            <p class="product-card__meta">20 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">1 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="1490" data-name="Мягкий бизиборд мячик колобок ма…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0601-460x460.jpg" alt="Бизиборд дом развивающий смайлики в городе 29х36 см со светом" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд дом развивающий смайлики в городе 29х36 см со светом</a></h3>
+            <p class="product-card__meta">29х29х36 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4490" data-name="Бизиборд дом развивающий смайлик…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0604-460x460.jpg" alt="Бизиборд домик смайлики на машинке 2.0 со светом" loading="lazy"></div>
+          <div class="product-card__badges"><span class="badge badge--sun">Хит продаж</span></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик смайлики на машинке 2.0 со светом</a></h3>
+            <p class="product-card__meta">25х25х29 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">3 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="3490" data-name="Бизиборд домик смайлики на машин…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        </div></div>
+    </div>
+  </section>
+
+  <section class="section" id="categories" aria-labelledby="categories-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="categories-title">Каталог бизибордов</h2>
+          <p>Домики, доски, кубики, мягкие и настенные модели — выберите формат, который подойдёт ребёнку или группе.</p>
+        </div>
+      </div>
+      <div class="cat-showcase">
+        <div class="cat-feature-grid">
+          <a class="cat-feature cat-feature--rose" href="domiki.html">
+            <img class="cat-feature__img" src="assets/img/cat-big-domiki.jpg" alt="" width="756" height="650" loading="lazy">
+            <span class="cat-feature__content">
+              <h3>Бизиборды домики</h3>
+              <p>Самые функциональные: объединяют классический бизиборд, сейф, кукольный домик и даже ночник.</p>
+            </span>
+          </a>
+          <a class="cat-feature cat-feature--teal" href="myagkie-bizibordy.html">
+            <img class="cat-feature__img" src="assets/img/cat-big-myagkie.jpg" alt="" width="756" height="650" loading="lazy">
+            <span class="cat-feature__content">
+              <h3>Мягкие бизиборды</h3>
+              <p>Самые безопасные фетровые бизиборды-трансформеры для малышей от 6 месяцев.</p>
+              <span class="cat-feature__badge">Новинка</span>
+            </span>
+          </a>
+          <a class="cat-feature cat-feature--sun" href="doski.html">
+            <img class="cat-feature__img" src="assets/img/cat-big-doski.jpg" alt="" width="756" height="650" loading="lazy">
+            <span class="cat-feature__content">
+              <h3>Бизиборды доски</h3>
+              <p>Нестареющая классика и лучший вариант для небольших квартир: крепим на стену и экономим место.</p>
+            </span>
+          </a>
+        </div>
+        <div class="cat-mini-grid">
+          <a class="cat-mini" href="kubiki.html">
+            <img src="assets/img/cat-mini-kubiki.png" alt="" width="500" height="500" loading="lazy">
+            <span>Бизиборды<br>кубики</span>
+          </a>
+          <a class="cat-mini" href="skladnye.html">
+            <img src="assets/img/cat-mini-skladnye.png" alt="" width="500" height="500" loading="lazy">
+            <span>Складные<br>бизиборды</span>
+          </a>
+          <a class="cat-mini" href="personazhi.html">
+            <img src="assets/img/cat-mini-personazhi.png" alt="" width="500" height="500" loading="lazy">
+            <span>Бизиборды<br>персонажи</span>
+          </a>
+          <a href="#" data-demo-message="Раздел в разработке" class="cat-mini">
+            <img src="assets/img/cat-mini-pazly.png" alt="" width="500" height="500" loading="lazy">
+            <span>Детские<br>пазлы</span>
+          </a>
+          <a class="cat-mini" href="nastennye.html">
+            <img src="assets/img/cat-mini-nastennye.png" alt="" width="500" height="500" loading="lazy">
+            <span>Настенные<br>бизиборды</span>
+          </a>
+          <a class="cat-mini" href="detskim-uchrezhdeniyam.html">
+            <img src="assets/img/cat-mini-uchrezhdeniya.png" alt="" width="500" height="500" loading="lazy">
+            <span>Детским<br>учреждениям</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+
+  <section class="section" id="popular" aria-labelledby="popular-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="popular-title">Популярные товары по категориям</h2>
+          <p>Хиты в каждой категории — от домиков и досок до панелей для ДОУ.</p>
+        </div>
+      </div>
+      <div class="tabs tabs--home">
+        <div class="tabs__list" role="tablist" aria-label="Категории популярных товаров">
+          <button class="tabs__tab" type="button" role="tab" id="pop-tab-0" aria-controls="pop-panel-0" aria-selected="true">БизиДомики</button>
+          <button class="tabs__tab" type="button" role="tab" id="pop-tab-1" aria-controls="pop-panel-1" aria-selected="false" tabindex="-1">БизиДоски</button>
+          <button class="tabs__tab" type="button" role="tab" id="pop-tab-2" aria-controls="pop-panel-2" aria-selected="false" tabindex="-1">Складные</button>
+          <button class="tabs__tab" type="button" role="tab" id="pop-tab-3" aria-controls="pop-panel-3" aria-selected="false" tabindex="-1">Мягкие</button>
+          <button class="tabs__tab" type="button" role="tab" id="pop-tab-4" aria-controls="pop-panel-4" aria-selected="false" tabindex="-1">Панели для ДОУ</button>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="pop-panel-0" aria-labelledby="pop-tab-0" tabindex="0">
+<div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0503-460x460.jpg" alt="Бизиборд домик смайлики на паровозике со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>4,9</b><span>· 13 отзывов</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик смайлики на паровозике со светом</a></h3>
+            <p class="product-card__meta">29х35 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик смайлики на паров…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0506-952x952.jpg" alt="Бизиборд домик Смайлики на ферме со светом 29х35 см" loading="lazy"></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>5</b><span>· 6 отзывов</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик Смайлики на ферме со светом 29х35 см</a></h3>
+            <p class="product-card__meta">29х35 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик смайлики на ферме…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0601-460x460.jpg" alt="Бизиборд дом развивающий смайлики в городе 29х36 см со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд дом развивающий смайлики в городе 29х36 см со светом</a></h3>
+            <p class="product-card__meta">29х29х36 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4490" data-name="Бизиборд дом развивающий смайлик…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0602-460x460.jpg" alt="Бизиборд дом развивающий лапки 25х29 см" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд дом развивающий лапки 25х29 см</a></h3>
+            <p class="product-card__meta">25х25х29 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">3 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="3490" data-name="Бизиборд дом развивающий лапки 2…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="pop-panel-1" aria-labelledby="pop-tab-1" tabindex="0" hidden>
+<div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/W007_1-636x636.jpg" alt="Бизиборд премиум односторонний голубика 60 х 90 см" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд премиум односторонний голубика 60 х 90 см</a></h3>
+            <p class="product-card__meta">60х90 см · 1 сторона</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">9 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="9490" data-name="Бизиборд премиум односторонний г…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/W007-460x460.jpg" alt="Бизиборд премиум односторонний питайя 60 х 90 см" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд премиум односторонний питайя 60 х 90 см</a></h3>
+            <p class="product-card__meta">60х90 см · 1 сторона</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">9 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="9490" data-name="Бизиборд премиум односторонний п…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="pop-panel-2" aria-labelledby="pop-tab-2" tabindex="0" hidden>
+<div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/W005-636x636.jpg" alt="Бизиборд люкс с магнитно-меловой доской голубика 50х60 см" loading="lazy"></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>4,7</b><span>· 3 отзыва</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд люкс с магнитно-меловой доской голубика 50х60 см</a></h3>
+            <p class="product-card__meta">50х60 см · 2 стороны</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">8 890 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="8890" data-name="Бизиборд люкс с магнитно-меловой…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/W008-636x636.jpg" alt="Бизиборд премиум с магнитно-меловой доской фисташка 60х90 см" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд премиум с магнитно-меловой доской фисташка 60х90 см</a></h3>
+            <p class="product-card__meta">60х90 см · 2 стороны</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">11 890 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="11890" data-name="Бизиборд премиум с магнитно-мело…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="pop-panel-3" aria-labelledby="pop-tab-3" tabindex="0" hidden>
+<div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/ksetkm15l-460x460.jpg" alt="Мягкий бизиборд кубик - софтики в лесу 15х15 см (к-05)" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкий бизиборд кубик - софтики в лесу 15х15 см (к-05)</a></h3>
+            <p class="product-card__meta">15х15 см · в разобранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">2 390 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="2390" data-name="Мягкий бизиборд кубик - софтики…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/kssb200frog-460x460.jpg" alt="Мягкий бизиборд мячик лягушонок макси (к-04)" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкий бизиборд мячик лягушонок макси (к-04)</a></h3>
+            <p class="product-card__meta">в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">1 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="1490" data-name="Мягкий бизиборд мячик лягушонок…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/ksst001-460x460.jpg" alt="Мягкая развивающая игрушка черепашка 30х35х21см (к-09)" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкая развивающая игрушка черепашка 30х35х21см (к-09)</a></h3>
+            <p class="product-card__meta">30х35х21 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">3 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="3490" data-name="Мягкая развивающая игрушка череп…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/k21-460x460.jpg" alt="Мягкий бизиборд мячик колобок макси (к-21)" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкий бизиборд мячик колобок макси (к-21)</a></h3>
+            <p class="product-card__meta">20 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">1 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="1490" data-name="Мягкий бизиборд мячик колобок ма…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="pop-panel-4" aria-labelledby="pop-tab-4" tabindex="0" hidden>
+<div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/bzh11-460x460.jpg" alt="Тактильно-развивающая панель «гусеница жужа»" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Тактильно-развивающая панель «гусеница жужа»</a></h3>
+            <p class="product-card__meta">330 см · изготовление от 7 дней</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">150 600 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="150600" data-name="Тактильно-развивающая панель «гу…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/nbk100-460x460.jpg" alt="Набор бизибордов - космическое приключение" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Набор бизибордов - космическое приключение</a></h3>
+            <p class="product-card__meta">75х75 см · изготовление от 7 дней</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">136 700 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="136700" data-name="Набор бизибордов - космическое п…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/10231-460x460.png" alt="Бизиборд игрушка-2 100х125 см со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд игрушка-2 100х125 см со светом</a></h3>
+            <p class="product-card__meta">100х125 см · изготовление от 7 дней</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">56 900 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="56900" data-name="Бизиборд игрушка-2 100х125 см со…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/nbzh003-460x460.jpg" alt="Большой набор бизибордов - зоопарк" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Большой набор бизибордов - зоопарк</a></h3>
+            <p class="product-card__meta">разный · изготовление от 7 дней</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">125 700 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="125700" data-name="Большой набор бизибордов - зоопа…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+      </div>
+      <div class="popular-about" id="about">
+        <h2 id="about-title" class="sr-only">О магазине Бизибордум</h2>
+        <div class="about-band">
+          <div class="about-band__left">
+            <img class="about-band__photo" src="assets/img/about-photo.png" alt="Анастасия, основатель магазина Бизибордум" width="111" height="142" loading="lazy">
+            <div>
+              <div class="about-band__hello">Всем привет</div>
+              <div class="about-band__name">Меня зовут Анастасия</div>
+              <div class="about-band__role">Более 7 лет мы с командой развиваем «Бизибордум»</div>
+            </div>
+          </div>
+          <div class="about-band__right">
+            <div class="about-band__text">
+              <p>Мы собрали на одной странице <b>лучшие, по мнению покупателей, бизиборды</b> — список регулярно обновляется.</p>
+              <p>И главное — <b>90% моделей есть в наличии на складе</b> и готовы к отгрузке уже сегодня.</p>
+            </div>
+            <a class="btn btn-secondary about-band__btn" href="catalog.html">Перейти <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>      </div>
+
+    </div>
+  </section>
+
+  <section class="section section--white home-picks" aria-labelledby="bdd-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="bdd-title">Подборки</h2>
+          <p>Собрали бизиборды в удобные подборки: для мальчиков, девочек и малышей от 1 года, а также модели со светом, телефоном и большие бизидома.</p>
+        </div>
+      </div>
+      <div class="picks-layout">
+        <div class="picks-features">
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-tile pick-tile--mint">
+            <span class="pick-tile__title">Бизиборды<br>для мальчиков</span>
+            <img class="pick-tile__art" src="assets/img/bdd-toy-car.svg" alt="" loading="lazy">
+            <span class="pick-tile__btn">Подробнее</span>
+          </a>
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-tile pick-tile--rose">
+            <span class="pick-tile__title">Бизиборды<br>для девочек</span>
+            <img class="pick-tile__art" src="assets/img/bdd-bow.svg" alt="" loading="lazy">
+            <span class="pick-tile__btn">Подробнее</span>
+          </a>
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-tile pick-tile--sun">
+            <span class="pick-tile__title">Бизиборды<br>на 1 годик</span>
+            <img class="pick-tile__art" src="assets/img/bdd-kangaroo.svg" alt="" loading="lazy">
+            <span class="pick-tile__btn">Подробнее</span>
+          </a>
+        </div>
+        <div class="picks-list">
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-row">Бизикубики со светом<span class="pick-row__icons" aria-hidden="true"><img src="assets/img/pick-icon-cube.svg" alt="" loading="lazy"><img src="assets/img/pick-icon-bulb.svg" alt="" loading="lazy"></span></a>
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-row">Домики со светом<span class="pick-row__icons" aria-hidden="true"><img src="assets/img/pick-icon-house.svg" alt="" loading="lazy"><img src="assets/img/pick-icon-bulb.svg" alt="" loading="lazy"></span></a>
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-row">Бизиборды с телефоном<span class="pick-row__icons" aria-hidden="true"><img src="assets/img/pick-icon-phone.svg" alt="" loading="lazy"></span></a>
+          <a href="#" data-demo-message="Подборка в разработке" class="pick-row">Большие бизидома<span class="pick-row__icons" aria-hidden="true"><img src="assets/img/pick-icon-arrows.svg" alt="" loading="lazy"><img src="assets/img/pick-icon-house.svg" alt="" loading="lazy"></span></a>
+        </div>
+      </div>
+      <div class="picks-prices">
+        <a href="#" data-demo-message="Подборка в разработке" class="pick-price">
+          <span class="pick-price__body">
+            <span class="pick-price__title">Выгодно сегодня</span>
+            <span class="pick-price__sub">Бизиборды до 4000 ₽</span>
+          </span>
+          <span class="pick-price__arrow" aria-hidden="true"><svg viewBox="0 0 8 8"><path d="M1.5 6.5 6.5 1.5M6.5 1.5H2.5M6.5 1.5V5.5"/></svg></span>
+        </a>
+        <a href="#" data-demo-message="Подборка в разработке" class="pick-price">
+          <span class="pick-price__body">
+            <span class="pick-price__title">Комфортная покупка</span>
+            <span class="pick-price__sub">Бизиборды от 4000 ₽ до 6000 ₽</span>
+          </span>
+          <span class="pick-price__arrow" aria-hidden="true"><svg viewBox="0 0 8 8"><path d="M1.5 6.5 6.5 1.5M6.5 1.5H2.5M6.5 1.5V5.5"/></svg></span>
+        </a>
+        <a href="#" data-demo-message="Подборка в разработке" class="pick-price">
+          <span class="pick-price__body">
+            <span class="pick-price__title">На все деньги</span>
+            <span class="pick-price__sub">Бизиборды от 6000 ₽ до 10000 ₽</span>
+          </span>
+          <span class="pick-price__arrow" aria-hidden="true"><svg viewBox="0 0 8 8"><path d="M1.5 6.5 6.5 1.5M6.5 1.5H2.5M6.5 1.5V5.5"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  
+
+    <section class="section section--white" aria-labelledby="purchased-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="purchased-title">Эти бизиборды покупают чаще всего</h2>
+          <p>За последние два дня — возможно, понравятся и вам.</p>
+        </div>
+        <div class="shelf-nav"><button class="shelf-btn shelf-btn--prev" type="button" data-shelf-prev aria-label="Предыдущие товары"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="shelf-btn" type="button" data-shelf-next aria-label="Следующие товары"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="shelf-wrap"><div class="shelf" data-shelf>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/fibd0501-460x460.jpg" alt="Домик развивающий лапки макси, 38х40х60 см со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Домик развивающий лапки макси, 38х40х60 см со светом</a></h3>
+            <p class="product-card__meta">38х40х60 см · разборной</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">7 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="7990" data-name="Домик развивающий лапки макси, 3…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0503-460x460.jpg" alt="Бизиборд домик смайлики на паровозике со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>4,9</b><span>· 13 отзывов</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик смайлики на паровозике со светом</a></h3>
+            <p class="product-card__meta">29х35 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик смайлики на паров…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/zheltyj-460x460.jpg" alt="Бизиборд домик 40х40х60 см со светом, желтый" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик 40х40х60 см со светом, желтый</a></h3>
+            <p class="product-card__meta">40х40х60 см · в разобранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">9 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="9990" data-name="Бизиборд домик 40х40х60 см со св…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/k21-460x460.jpg" alt="Мягкий бизиборд мячик колобок макси (к-21)" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Мягкий бизиборд мячик колобок макси (к-21)</a></h3>
+            <p class="product-card__meta">20 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">1 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="1490" data-name="Мягкий бизиборд мячик колобок ма…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0507-460x460.jpg" alt="Бизиборд домик развивающий смайлики на аттракционе со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <div class="product-card__rating"><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg><b>5</b><span>· 3 отзыва</span></div>
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик развивающий смайлики на аттракционе со светом</a></h3>
+            <p class="product-card__meta">30х35 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик развивающий смайл…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/48672-460x460.jpg" alt="Набор бизибордов помогаю по хозяйству" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Набор бизибордов помогаю по хозяйству</a></h3>
+            <p class="product-card__meta">по запросу · изготовление от 7 дней</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">18 290 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="18290" data-name="Набор бизибордов помогаю по хозя…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0601-460x460.jpg" alt="Бизиборд дом развивающий смайлики в городе 29х36 см со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд дом развивающий смайлики в городе 29х36 см со светом</a></h3>
+            <p class="product-card__meta">29х29х36 см · в собранном виде</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 490 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4490" data-name="Бизиборд дом развивающий смайлик…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__media"><img src="assets/img/etbd0605-460x460.jpg" alt="Бизиборд домик карусель 30х35 см со светом" loading="lazy"></div>
+          <div class="product-card__body">
+            <h3 class="product-card__title"><a href="product.html">Бизиборд домик карусель 30х35 см со светом</a></h3>
+            <p class="product-card__meta">30х35 см · разборной</p>
+            <div class="product-card__foot">
+              <div class="price-row"><span class="price">4 990 ₽</span></div>
+              <button class="btn btn-primary btn-add" type="button" data-add-cart="1" data-price="4990" data-name="Бизиборд домик карусель 30х35 см…"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>В корзину</button>
+            </div>
+          </div>
+        </article>
+        </div></div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="reviews-title">Отзывы (242)</h2>
+          <p>Родители, детские сады и организации — о качестве, доставке и сервисе.</p>
+        </div>
+        <div class="section-head__right reviews-head__right">
+          <div class="reviews-summary">
+            <span class="reviews-summary__score">4,9</span>
+            <span class="stars" aria-label="Оценка 4,9 из 5">★★★★★</span>
+          </div>
+          <div class="shelf-nav reviews-shelf-nav">
+            <button class="shelf-btn shelf-btn--prev" type="button" data-shelf-prev aria-label="Предыдущие отзывы"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            <button class="shelf-btn" type="button" data-shelf-next aria-label="Следующие отзывы"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-carousel" data-shelf aria-label="Отзывы покупателей">
+        <article class="review-card">
+          <div class="review-card__head">
+            <div>
+              <div class="review-card__author-name">Андрей</div>
+              <div class="review-card__date">08.06.2022</div>
+            </div>
+            <span class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</span>
+          </div>
+          <div class="review-card__product">Бизиборд домик Смайлики на ферме со светом 29х35 см</div>
+          <p class="review-card__text">Спасибо за бизиборд-домик «Смайлики на ферме»! Товар качественный, соответствует фото. Доставка быстрая, упаковка надёжная — подарок уже ждёт именинника!</p>
+          <div class="review-card__photos">
+            <img src="assets/img/review-photo-1.jpg" alt="Фото к отзыву Андрей: бизиборд домик смайлики на ферме со светом 29х35 см" width="800" height="800" loading="lazy">
+            <img src="assets/img/review-photo-2.jpg" alt="Фото к отзыву Андрей: бизиборд домик смайлики на ферме со светом 29х35 см" width="800" height="800" loading="lazy">
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div>
+              <div class="review-card__author-name">Сергей</div>
+              <div class="review-card__date">18.03.2024</div>
+            </div>
+            <span class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</span>
+          </div>
+          <div class="review-card__product">Мега-набор развивающих пазлов половинок (6+1 в подарок)</div>
+          <p class="review-card__text">Покупали мега-набор пазлов половинок. Понравились деревянные подставки и темы: играем с обоими детьми — младшему годик, старшему три года. В наборе ждал сюрприз!</p>
+        </article>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div>
+              <div class="review-card__author-name">Елена</div>
+              <div class="review-card__date">25.11.2022</div>
+            </div>
+            <span class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</span>
+          </div>
+          <div class="review-card__product">Бизиборд домик Смайлики на ферме со светом 29х35 см</div>
+          <p class="review-card__text">Очень долго выбирали и наконец получили наш бизиборд! Заказали на годик дочке. Спасибо за быструю доставку, отличную упаковку и простоту оформления — ребёнок в восторге!</p>
+          <div class="review-card__photos">
+            <img src="assets/img/review-photo-3.jpg" alt="Фото к отзыву Елена: бизиборд домик смайлики на ферме со светом 29х35 см" width="800" height="800" loading="lazy">
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div>
+              <div class="review-card__author-name">Е.В.</div>
+              <div class="review-card__date">23.04.2023</div>
+            </div>
+            <span class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</span>
+          </div>
+          <div class="review-card__product">Бизиборд домик Знайка Семицвет Кроха со светом</div>
+          <p class="review-card__text">Хорошая развивайка для ребёнка: выполнено аккуратно и безопасно для малыша, многофункциональный бизиборд, понравился. Спасибо за хорошую и умную игрушку!</p>
+        </article>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div>
+              <div class="review-card__author-name">Организация</div>
+              <div class="review-card__date">01.04.2026</div>
+            </div>
+            <span class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</span>
+          </div>
+          <div class="review-card__product">Развивающая панель Крокодил 251х62 см</div>
+          <p class="review-card__text">Заказывали развивающую панель «Крокодил» для детского сада. Всё отлично! Выполнено оперативно и качественно, дети в восторге, воспитатели довольны. Рекомендуем!</p>
+        </article>
+        <article class="review-card">
+          <div class="review-card__head">
+            <div>
+              <div class="review-card__author-name">Елена</div>
+              <div class="review-card__date">28.06.2022</div>
+            </div>
+            <span class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</span>
+          </div>
+          <div class="review-card__product">Мягкий бизиборд конструктор — Софтики в Лесу (кубик, коврик, бортик, книжка)</div>
+          <p class="review-card__text">Мягкий бизиборд «Софтики в лесу» очень яркий и интересный. Сделано аккуратно и качественно, детали приятные на ощупь. Нам с ребёнком всё понравилось, играем каждый день!</p>
+        </article>
+      </div>
+      <div class="section-more">
+        <a class="btn btn-secondary" href="reviews.html">Все отзывы</a>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section class="section" id="blog" aria-labelledby="journal-title">
+    <div class="container">
+      <div class="quiz-banner">
+              <img class="quiz-banner__img" src="assets/img/quiz-house.png" alt="" loading="lazy">
+              <div class="quiz-banner__text">
+                <h2>Не знаете, какой бизиборд выбрать?</h2>
+                <p>Ответьте на несколько вопросов — и мы подберём игрушку под возраст и интересы ребёнка.</p>
+              </div>
+              <button class="btn quiz-banner__btn" type="button" data-modal-open="quiz">Пройти тест</button>
+            </div>
+      <div class="section-head">
+        <div>
+          <h2 id="journal-title">Блог Бизибордум</h2>
+          <p>Новости магазина и производителей, обзоры и полезные статьи о выборе бизибордов.</p>
+        </div>
+      </div>
+      <div class="tabs tabs--home tabs--journal">
+        <div class="tabs__list" role="tablist" aria-label="Материалы блога">
+          <button class="tabs__tab" type="button" role="tab" id="journal-tab-0" aria-controls="journal-panel-0" aria-selected="true">События <span>(12)</span></button>
+          <button class="tabs__tab" type="button" role="tab" id="journal-tab-1" aria-controls="journal-panel-1" aria-selected="false" tabindex="-1">Полезные статьи <span>(5)</span></button>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="journal-panel-0" aria-labelledby="journal-tab-0" tabindex="0" data-shelf-scope>
+          <div class="journal-head">
+            <div class="shelf-nav"><button class="shelf-btn shelf-btn--prev" type="button" data-shelf-prev aria-label="Предыдущие события"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="shelf-btn" type="button" data-shelf-next aria-label="Следующие события"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          </div>
+          <div class="shelf-wrap"><div class="shelf" data-shelf>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-stat23.jpg" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2025-01-13 12:56:33</span>
+                <span class="news-card__title">Как выбрать игрушки для детского сада?</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-stat21.jpg" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2024-12-25 11:49:50</span>
+                <span class="news-card__title">Где обустроить игровую зону для детей и чем это полезно заведению</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-stat22.jpg" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2024-12-11 13:59:27</span>
+                <span class="news-card__title">Топ бизибордов 2024</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-stat20.jpg" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2024-11-28 11:30:27</span>
+                <span class="news-card__title">Настенные бизиборды под заказ</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-6.png" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2022-08-05 08:11:53</span>
+                <span class="news-card__title">Новая линейка у Evotoys - ЭвоПарк</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-5.png" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2022-08-05 07:56:21</span>
+                <span class="news-card__title">Серия Радуга от Evotoys в рестайлинге, встречайте!</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-4.png" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2022-08-05 07:28:08</span>
+                <span class="news-card__title">В мягких бизибордах от Evotoys необыкновенные новинки!</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-3.png" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2022-08-05 07:07:36</span>
+                <span class="news-card__title">В линейке Малыши от Evotoys пополнение - Малыши и паровозик</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-2.png" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2022-08-05 06:55:38</span>
+                <span class="news-card__title">Новинка от Evotoys - кубики с применением 3D технологий. Еще безопаснее и качественнее!</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-1.png" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2022-08-05 06:36:14</span>
+                <span class="news-card__title">Новинки от Evotoys - 4 мягких кубика!</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-vidmyag.jpg" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2021-09-10 09:02:18</span>
+                <span class="news-card__title">Видео обзор на новинки от Евотойс - мягкие бииборды</span>
+              </span>
+            </a>
+            <a class="news-card" href="article.html">
+              <span class="news-card__img"><img src="assets/img/news-mygkie.jpg" alt="" loading="lazy"></span>
+              <span class="news-card__body">
+                <span class="news-card__date">2021-07-07 18:03:36</span>
+                <span class="news-card__title">Новинка от Евотойс - мягкие бизиборды!</span>
+              </span>
+            </a>
+          </div></div>
+        </div>
+        <div class="tabs__panel" role="tabpanel" id="journal-panel-1" aria-labelledby="journal-tab-1" tabindex="0" data-shelf-scope hidden>
+          <div class="journal-head">
+            <div class="shelf-nav"><button class="shelf-btn shelf-btn--prev" type="button" data-shelf-prev aria-label="Предыдущие статьи"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button class="shelf-btn" type="button" data-shelf-next aria-label="Следующие статьи"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          </div>
+          <div class="shelf-wrap"><div class="shelf" data-shelf>
+            <a href="article.html" class="article-card">
+              <span class="article-card__img"><img src="assets/img/article-9.jpg" alt="" loading="lazy"></span>
+              <span class="article-card__body">
+                <span class="article-card__title">Безопасен ли бизиборд для детей?</span>
+                <span class="article-card__btn">Читать статью</span>
+              </span>
+            </a>
+            <a href="article.html" class="article-card">
+              <span class="article-card__img"><img src="assets/img/article-7.jpg" alt="" loading="lazy"></span>
+              <span class="article-card__body">
+                <span class="article-card__title">Зачем покупать бизиборд?</span>
+                <span class="article-card__btn">Читать статью</span>
+              </span>
+            </a>
+            <a href="article.html" class="article-card">
+              <span class="article-card__img"><img src="assets/img/article-6.jpg" alt="" loading="lazy"></span>
+              <span class="article-card__body">
+                <span class="article-card__title">Чем бизиборд лучше других развивающих игрушек?</span>
+                <span class="article-card__btn">Читать статью</span>
+              </span>
+            </a>
+            <a href="article.html" class="article-card">
+              <span class="article-card__img"><img src="assets/img/article-4.jpg" alt="" loading="lazy"></span>
+              <span class="article-card__body">
+                <span class="article-card__title">Evotoys ( Эвотойс ) – честный обзор на бизиборды производителя</span>
+                <span class="article-card__btn">Читать статью</span>
+              </span>
+            </a>
+            <a href="article.html" class="article-card">
+              <span class="article-card__img"><img src="assets/img/article-vliyaet.jpg" alt="" loading="lazy"></span>
+              <span class="article-card__body">
+                <span class="article-card__title">Как бизиборд влияет на развитие ребенка?</span>
+                <span class="article-card__btn">Читать статью</span>
+              </span>
+            </a>
+          </div></div>
+        </div>
+      </div>
+      <div class="section-more">
+        <a class="btn btn-secondary" href="blog.html">Перейти в блог</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--white" id="delivery" aria-labelledby="steps-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="steps-title">Заказать бизиборд легко</h2>
+          <p>Несколько простых шагов</p>
+        </div>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-card__top">
+            <span class="step-card__icon step-card__icon--rose"><img src="assets/img/step-icon-order.svg" alt="" width="24" height="24" loading="lazy"></span>
+            <span class="step-card__ghost" aria-hidden="true">1</span>
+          </div>
+          <h3>Оформить заказ</h3>
+          <ul>
+            <li>Через корзину на сайте</li>
+            <li>Быстрый заказ через кнопку «Купить в 1 клик»</li>
+            <li>По телефону по будням с 9:00 до 18:00</li>
+            <li>Через ВКонтакте</li>
+            <li>Принимаем заказы на сайте круглосуточно</li>
+          </ul>
+        </article>
+        <article class="step-card">
+          <div class="step-card__top">
+            <span class="step-card__icon step-card__icon--sun"><img src="assets/img/step-icon-delivery.svg" alt="" width="24" height="24" loading="lazy"></span>
+            <span class="step-card__ghost" aria-hidden="true">2</span>
+          </div>
+          <h3>Выбрать доставку</h3>
+          <ul>
+            <li>Доставляем по Москве и всей России</li>
+            <li>Курьер до двери или сеть пунктов выдачи</li>
+            <li>Любым удобным для вас способом</li>
+            <li>Почтой России, если других способов нет</li>
+            <li>Менеджеры подберут оптимальный по стоимости вариант</li>
+          </ul>
+        </article>
+        <article class="step-card" id="opt">
+          <div class="step-card__top">
+            <span class="step-card__icon step-card__icon--teal"><img src="assets/img/step-icon-pay.svg" alt="" width="24" height="24" loading="lazy"></span>
+            <span class="step-card__ghost" aria-hidden="true">3</span>
+          </div>
+          <h3>Оплатить заказ</h3>
+          <ul>
+            <li>Наличными или картой курьеру</li>
+            <li>Наличными или картой в пункте выдачи</li>
+            <li>Онлайн — карта или электронные деньги</li>
+            <li>По счёту для организаций и ИП</li>
+            <li>Кредит «Заплатить по частям» на 6 или 12 месяцев, 30 дней без % и переплаты</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="seo-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="seo-title">О бизибордах</h2>
+          <p>Зачем ребенку бизиборд, какие они бывают и почему родители выбирают наш магазин.</p>
+        </div>
+      </div>
+      <div class="seo-article">
+        <div class="seo-top">
+          <div class="seo-lead">
+            <p>Доказано, что на первые 1,5 года жизни ребенка приходится один из основных этапов развития головного мозга – малыши активно познают окружающий мир через тактильные ощущения. И чтобы сделать этот процесс максимально эффективным, современные родители покупают бизиборды – игрушки, созданные в соответствии с методикой раннего развития Марии Монтессори. Бизиборд – это развивающий центр с большим количеством мелких предметов: веревочками, шестеренками, застежками, кнопками, защелками. Ощупывая элементы, ребенок в ходе игры самостоятельно понимает их предназначение. В нашем интернет-магазине собраны самые эффективные и безопасные модели от всех известных производителей. Вам осталось только выбрать подходящий вариант и оформить заказ.</p>
+          </div>
+          <div class="seo-stat-card">
+            <div class="seo-stat-card__main">
+              <div class="seo-stat-card__row">
+                <strong class="seo-stat-card__price">≈ 16 ₽</strong>
+                <span class="seo-stat-card__per" aria-hidden="true">/</span>
+                <span class="seo-stat-card__per">в день</span>
+                <img class="seo-stat-card__star" src="assets/img/seo-stat-star.svg" alt="" aria-hidden="true" loading="lazy">
+              </div>
+              <span class="seo-stat-card__label">стоит развитие малыша</span>
+            </div>
+            <div class="seo-stat-card__note">
+              <span class="seo-stat-card__asterisk" aria-hidden="true">*</span>
+              <span>6 000 ₽ за бизиборд делим на 365 дней игр</span>
+            </div>
+          </div>
+        </div>
+        <div class="seo-chapter">
+          <h3>Почему ребенку нужен бизиборд – 5 причин</h3>
+          <p>Перечислим особенности этой развивающей игрушки:</p>
+          <ol class="seo-reasons-list">
+            <li>Играя с элементами, малыш быстрее сверстников научится включать лампочки, открывать и закрывать замочки, завязывать шнурки, застегивать молнию.</li>
+            <li>Из-за большого количества разнообразных деталей бизиборд заменяет минимум 14 игрушек.</li>
+            <li>Игра с замочками, колокольчиками и шестеренками настолько увлекательная, что ваш непоседа 30-60 минут в день будет занят полезным делом.</li>
+            <li>Ребенок не только учится использовать бытовые приборы – при игре с бизибордом интенсивно развиваются мелкая моторика, координация движений, логика и усидчивость.</li>
+            <li>Такая игрушка не теряет актуальность несколько лет – каждый раз кроха открывает для себя новые свойства прикрепленных на доски элементов.</li>
+          </ol>
+        </div>
+        <div class="seo-columns">
+          <div class="seo-chapter">
+            <h3>Большой выбор моделей на bizibordum.ru</h3>
+            <p>В нашем каталоге представлены разные виды бизибордов:</p>
+            <div class="seo-types"><span>доски</span><span>кубы</span><span>домики</span><span>складные</span><span>настенные</span><span>в форме персонажей мультфильмов</span></div>
+            <p>Широкий ассортимент и разный уровень сложности позволяют легко подобрать интересный вариант для мальчиков и девочек любого возраста – от 8-9 месяцев до 3-4 лет.</p>
+            <p>А главное – мы предлагаем только качественные товары, абсолютно безопасные для самых маленьких.</p>
+          </div>
+          <div class="seo-chapter">
+            <h3>Преимущества нашего интернет-магазина</h3>
+            <p>Решив купить развивающую игрушку на нашем сайте, вы делаете выбор в пользу сертифицированных и безопасных товаров по доступной стоимости – модели производятся из натуральных материалов, покрываются нетоксичными красками.</p>
+            <p>Наша гордость – не только качественные товары, но и высокий уровень сервиса:</p>
+            <ul class="seo-list">
+              <li>оформление заказа занимает всего 60 секунд;</li>
+              <li>доставка – по всей России, отправка ежедневно;</li>
+              <li>регулярное пополнение ассортимента новинками, которые тщательно отбираются нашими специалистами.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="seo-calc">
+          <p>Все еще сомневаетесь в целесообразности покупки? Несложные подсчеты лучше любой рекламы: средняя цена бизиборда составляет 8300 руб. Делим сумму на количество дней в году, потому что ребенок будет с удовольствием играть с развивающим центром ежедневно. Результат: вы потратите на развитие малыша всего <strong>23 руб. за сутки</strong>. Это гораздо дешевле посещения различных кружков и секций.</p>
+          <p class="seo-cta">Заказывайте бизиборд прямо сейчас! Помогите ребенку быстрее познать окружающий мир через увлекательную игру!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contacts">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo-footer.svg" alt="Бизибордум" width="170" height="46">
+        <p>Развивающие бизиборды и игровое оборудование для дома, детских садов и центров. Работаем по всей России с 2019 года.</p>
+        <div class="footer__social">
+          <a href="https://vk.com/bizibordum_bizibord" target="_blank" rel="noopener" aria-label="Мы во ВКонтакте"><img src="assets/img/footer-vk.svg" alt="" width="24" height="24"></a>
+        </div>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <ul class="footer__contacts">
+          <li><a href="mailto:hello@bizibordum.ru"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>hello@bizibordum.ru</a></li>
+          <li><a href="tel:+74951081141"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l1.5 4.5-2.2 1.6a12 12 0 0 0 5.6 5.6l1.6-2.2L20 15v4a1.5 1.5 0 0 1-1.7 1.5C10.5 19.6 4.4 13.5 3.5 5.7A1.5 1.5 0 0 1 5 4Z"/></svg>+7 (495) 108-11-41</a></li>
+          <li><a href="tel:88007770528"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l1.5 4.5-2.2 1.6a12 12 0 0 0 5.6 5.6l1.6-2.2L20 15v4a1.5 1.5 0 0 1-1.7 1.5C10.5 19.6 4.4 13.5 3.5 5.7A1.5 1.5 0 0 1 5 4Z"/></svg>8 (800) 777-05-28</a></li>
+        </ul>
+        <p class="footer__hours">Работаем по будням с 9:00 до 18:00</p>
+      </div>
+      <div>
+        <h3>О нас</h3>
+        <ul class="footer__list">
+          <li><a href="about.html">Что такое bizibordum.ru</a></li>
+          <li><a href="contacts.html">Контактная информация</a></li>
+          <li><a href="policy.html">Публичная оферта</a></li>
+          <li><a href="policy.html">Правовая информация</a></li>
+          <li><a href="vacancies.html">Вакансии</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Информация</h3>
+        <ul class="footer__list">
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="catalog.html">Каталог товаров</a></li>
+          <li><a href="guarantees.html">Гарантия и возврат</a></li>
+          <li><a href="#" data-demo-message="Раздел в разработке">Оборудование для ДОУ</a></li>
+          <li><a href="opt.html">Опт</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Бизибордум. Все права защищены.</span>
+      <span><a href="policy.html">Публичная оферта</a> · <a href="#" data-demo-message="Страница в разработке">Политика обработки персональных данных</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
