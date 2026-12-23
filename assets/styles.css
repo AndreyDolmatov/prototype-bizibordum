@@ -4303,3 +4303,8 @@ html { scroll-behavior: auto; }
 }
 .toast .icon { flex: none; margin-top: 1px; }
 .toast span { min-width: 0; }
+
+
+/* Product card add button: green in-cart state */
+.product-card .btn-add.is-in-cart { background: #2E9A58; color: #fff; box-shadow: none; }
+.product-card .btn-add.is-in-cart:hover { background: #27864C; color: #fff; }

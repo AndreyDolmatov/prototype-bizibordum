@@ -1012,11 +1012,20 @@
         if (qtyBox) qtyBox.hidden = false;
         syncMobileBuybar();
       }
-      const label = btn.dataset.label || btn.innerHTML;
-      if (btn.dataset.label) {
-        btn.classList.add('is-added');
-        btn.innerHTML = 'Добавлено';
-        setTimeout(() => { btn.classList.remove('is-added'); btn.innerHTML = label; }, 1400);
+      if (btn.closest('.product-card')) {
+        const prevQty = parseInt(btn.dataset.cartQty || '0', 10) || 0;
+        const nextQty = prevQty + 1;
+        btn.dataset.cartQty = String(nextQty);
+        btn.classList.add('is-in-cart');
+        btn.classList.remove('is-added');
+        btn.textContent = nextQty + ' шт в корзине';
+      } else {
+        const label = btn.dataset.label || btn.innerHTML;
+        if (btn.dataset.label) {
+          btn.classList.add('is-added');
+          btn.innerHTML = 'Добавлено';
+          setTimeout(() => { btn.classList.remove('is-added'); btn.innerHTML = label; }, 1400);
+        }
       }
       const name = btn.dataset.name ? '«' + btn.dataset.name + '» ' : '';
       toast('Товар ' + name + 'в корзине');
