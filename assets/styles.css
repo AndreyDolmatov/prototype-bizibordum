@@ -4395,3 +4395,10 @@ html { scroll-behavior: auto; }
 @media (max-width: 960px) {
   .product-card .card-cart { padding: 0; }
 }
+
+
+/* Delivery card: wrapped change-city button pinned to the left on mobile */
+.delivery-card__city.is-wrapped {
+  margin-left: 0;
+  align-self: flex-start;
+}

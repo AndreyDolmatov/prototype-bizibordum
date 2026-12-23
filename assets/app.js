@@ -2189,4 +2189,19 @@
       }
     }
   })();
+
+  /* Delivery card: pin "Изменить город" to the left when it wraps to a new line */
+  $$('.delivery-card').forEach((card) => {
+    const city = $('.delivery-card__city', card);
+    const text = $('div', card);
+    if (!city || !text) return;
+    const update = () => {
+      const cr = city.getBoundingClientRect();
+      const tr = text.getBoundingClientRect();
+      city.classList.toggle('is-wrapped', cr.top >= tr.bottom - 1);
+    };
+    update();
+    if ('ResizeObserver' in window) new ResizeObserver(update).observe(card);
+    window.addEventListener('resize', update);
+  });
 })();
