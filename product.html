@@ -3,11 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+    if (!location.hash) window.addEventListener('pageshow', function () { window.scrollTo(0, 0); });
+  </script>
   <meta name="theme-color" content="#FFF0F1">
   <title>Бизиборд домик Смайлики на ферме со светом 29×35 см — Бизибордум | Редизайн-прототип</title>
   <meta name="description" content="Редизайн карточки товара Бизибордум: бизиборд домик Смайлики на ферме со светом 29×35 см.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=20261223c">
 </head>
 <body class="page-product has-mobile-bar">
 <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -696,6 +700,6 @@
   </div>
 </div>
 
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=20261223c"></script>
 </body>
 </html>

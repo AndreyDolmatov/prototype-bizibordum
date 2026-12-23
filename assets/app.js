@@ -5,11 +5,23 @@
   /* Always open pages at the top (no browser scroll restoration / anchor-like jumps) */
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   if (!location.hash) {
-    const scrollPageTop = () => { try { window.scrollTo(0, 0); } catch (e) {} };
+    const scrollPageTop = () => {
+      try {
+        window.scrollTo(0, 0);
+        document.documentElement.scrollTop = 0;
+        if (document.body) document.body.scrollTop = 0;
+      } catch (e) {}
+    };
     scrollPageTop();
-    requestAnimationFrame(scrollPageTop);
+    requestAnimationFrame(() => { scrollPageTop(); requestAnimationFrame(scrollPageTop); });
+    setTimeout(scrollPageTop, 60);
+    setTimeout(scrollPageTop, 250);
     window.addEventListener('load', scrollPageTop, { once: true });
-    window.addEventListener('pageshow', scrollPageTop);
+    window.addEventListener('pageshow', () => {
+      scrollPageTop();
+      setTimeout(scrollPageTop, 60);
+      setTimeout(scrollPageTop, 300);
+    });
   }
 
   const $ = (s, r = document) => r.querySelector(s);

@@ -4237,3 +4237,11 @@ body.viewed-open { overflow: hidden; }
 
 /* Page load scroll: no animated scroll restoration */
 html { scroll-behavior: auto; }
+
+
+/* Mobile header: equal spacing around burger (12px to edges, logo and header sides) */
+@media (max-width: 960px) {
+  .m-header .container { padding-left: 12px; padding-right: 12px; }
+  .m-header__row { min-height: 68px; padding: 12px 0; gap: 12px; }
+  .m-header__row .logo { margin-left: 0; }
+}
