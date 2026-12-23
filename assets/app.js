@@ -1017,12 +1017,45 @@
         syncMobileBuybar();
       }
       if (btn.closest('.product-card')) {
-        const prevQty = parseInt(btn.dataset.cartQty || '0', 10) || 0;
-        const nextQty = prevQty + 1;
-        btn.dataset.cartQty = String(nextQty);
-        btn.classList.add('is-in-cart');
-        btn.classList.remove('is-added');
-        btn.innerHTML = '<b>' + nextQty + ' шт</b><span>В корзине</span>';
+        const price = Number(btn.dataset.price || 0);
+        const productName = btn.dataset.name ? '«' + btn.dataset.name + '» ' : '';
+        let qty = 1;
+        const bar = document.createElement('div');
+        bar.className = 'card-cart';
+        bar.dataset.qty = '1';
+        bar.innerHTML = '<button type="button" class="card-cart__qty card-cart__minus" aria-label="Удалить товар из корзины"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>' +
+          '<a class="card-cart__center" href="cart.html"><b class="card-cart__count">1 шт</b><span>В корзине</span></a>' +
+          '<button type="button" class="card-cart__qty card-cart__plus" aria-label="Добавить ещё один товар"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>';
+        const countEl = $('.card-cart__count', bar);
+        const minus = $('.card-cart__minus', bar);
+        const plus = $('.card-cart__plus', bar);
+        minus.addEventListener('click', (ev) => {
+          ev.preventDefault(); ev.stopPropagation();
+          if (qty <= 1) {
+            cartState.count = Math.max(0, cartState.count - qty);
+            cartState.total = Math.max(0, cartState.total - price * qty);
+            renderHeaderCart();
+            bar.replaceWith(btn);
+            toast('Товар ' + productName + 'удалён из корзины');
+            return;
+          }
+          qty -= 1;
+          bar.dataset.qty = String(qty);
+          countEl.textContent = qty + ' шт';
+          cartState.count = Math.max(0, cartState.count - 1);
+          cartState.total = Math.max(0, cartState.total - price);
+          renderHeaderCart();
+        });
+        plus.addEventListener('click', (ev) => {
+          ev.preventDefault(); ev.stopPropagation();
+          qty += 1;
+          bar.dataset.qty = String(qty);
+          countEl.textContent = qty + ' шт';
+          cartState.count += 1;
+          cartState.total += price;
+          renderHeaderCart();
+        });
+        btn.replaceWith(bar);
       } else {
         const label = btn.dataset.label || btn.innerHTML;
         if (btn.dataset.label) {
