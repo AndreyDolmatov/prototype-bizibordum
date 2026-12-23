@@ -4245,3 +4245,14 @@ html { scroll-behavior: auto; }
   .m-header__row { min-height: 68px; padding: 12px 0; gap: 12px; }
   .m-header__row .logo { margin-left: 0; }
 }
+
+
+/* Mobile header: burger without background */
+@media (max-width: 960px) {
+  .burger,
+  .burger:hover,
+  .burger:active {
+    background: transparent;
+    border-radius: 0;
+  }
+}
