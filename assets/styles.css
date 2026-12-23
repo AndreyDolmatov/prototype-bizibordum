@@ -4269,3 +4269,37 @@ html { scroll-behavior: auto; }
   .promo-tag { height: 32px; padding: 0 15px; font-size: 14px; }
   .promo-tag--useful { top: calc(9.44% + 188px); }
 }
+
+
+/* Mobile about band: divider line with Anastasia photo pinned to it */
+@media (max-width: 960px) {
+  .about-band__left { position: relative; }
+  .about-band__left .about-band__photo { align-self: flex-end; }
+  .about-band__left > div { align-self: center; }
+  .about-band__left::after {
+    content: '';
+    position: absolute;
+    left: -18px;
+    right: -18px;
+    bottom: 0;
+    height: 1px;
+    background: var(--border);
+    pointer-events: none;
+  }
+}
+
+
+/* Toasts: full content width, icon top-left */
+.toast {
+  width: min(calc(100% - var(--gutter) - var(--gutter)), calc(var(--container) - var(--gutter) - var(--gutter)));
+  max-width: none;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 24px;
+  line-height: 1.4;
+}
+.toast .icon { flex: none; margin-top: 1px; }
+.toast span { min-width: 0; }
