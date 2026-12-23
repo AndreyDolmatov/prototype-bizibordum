@@ -993,6 +993,10 @@
   $$('[data-add-cart]').forEach((btn) => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
+      if (btn.closest('.product-card') && btn.classList.contains('is-in-cart')) {
+        window.location.href = 'cart.html';
+        return;
+      }
       const price = Number(btn.dataset.price || 0);
       const qty = btn.dataset.addCart === 'qty' ? Math.max(1, Number($('[data-product-qty-input]')?.value || 1)) : 1;
       if (price > 0) {
