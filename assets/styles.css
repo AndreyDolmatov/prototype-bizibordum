@@ -4225,3 +4225,15 @@ body.viewed-open { overflow: hidden; }
 @media (max-width: 960px) {
   .step-card__ghost { font-size: 48px; }
 }
+
+
+/* Mobile: search moved from header to drawer */
+.m-search-row { display: none !important; }
+.drawer__search { padding-bottom: 14px; margin-bottom: 2px; border-bottom: 1px solid var(--border); }
+.drawer__search .header-search { width: 100%; max-width: none; flex: none; }
+.drawer__search .header-search__field { height: 48px; padding-right: 2px; }
+.drawer__search .header-search input { font-size: 16px; height: 44px; }
+.drawer__search .header-search__submit { width: 42px; height: 42px; }
+
+/* Page load scroll: no animated scroll restoration */
+html { scroll-behavior: auto; }

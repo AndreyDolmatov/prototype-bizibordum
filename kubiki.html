@@ -187,16 +187,7 @@
           <a class="icon-btn" href="cart.html" aria-label="Корзина: 1 товар"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="header-cart__badge" data-cart-badge>1</span></span></a>
         </div>
       </div>
-      <div class="m-search-row">
-        <form class="header-search" role="search" action="#" onsubmit="return false">
-          <label class="sr-only" for="search-mobile">Поиск по каталогу</label>
-          <div class="header-search__field">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <input id="search-mobile" name="search" type="search" placeholder="Поиск: домик, кубики, доски…" autocomplete="off">
-            <button class="header-search__submit" type="submit" aria-label="Найти"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-          </div>
-        </form>
-      </div>
+      
     </div>
   </div>
 </header>
@@ -209,6 +200,9 @@
     <button class="icon-btn icon-btn--surface" type="button" data-drawer-close aria-label="Закрыть меню"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <div class="drawer__body">
+    <div class="drawer__search">
+      <form class="header-search" role="search" action="#" onsubmit="return false"> <label class="sr-only" for="search-drawer">Поиск по каталогу</label> <div class="header-search__field"> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> <input id="search-drawer" name="search" type="search" placeholder="Поиск по каталогу" autocomplete="off"> <button class="header-search__submit" type="submit" aria-label="Найти"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button> </div> </form>
+    </div>
     <p class="drawer__title">Для ДОУ и подрядчиков</p>
     <nav aria-label="Оборудование для ДОУ">
       <a class="drawer__link" href="#" data-demo-message="Раздел «Для ДОУ» в разработке">Готовые решения для детских зон <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>

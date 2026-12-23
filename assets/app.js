@@ -2,6 +2,16 @@
 (function () {
   'use strict';
 
+  /* Always open pages at the top (no browser scroll restoration / anchor-like jumps) */
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (!location.hash) {
+    const scrollPageTop = () => { try { window.scrollTo(0, 0); } catch (e) {} };
+    scrollPageTop();
+    requestAnimationFrame(scrollPageTop);
+    window.addEventListener('load', scrollPageTop, { once: true });
+    window.addEventListener('pageshow', scrollPageTop);
+  }
+
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const nf = new Intl.NumberFormat('ru-RU');
