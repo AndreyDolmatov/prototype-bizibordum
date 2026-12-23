@@ -1018,7 +1018,7 @@
         btn.dataset.cartQty = String(nextQty);
         btn.classList.add('is-in-cart');
         btn.classList.remove('is-added');
-        btn.textContent = nextQty + ' шт в корзине';
+        btn.innerHTML = '<b>' + nextQty + ' шт</b><span>В корзине</span>';
       } else {
         const label = btn.dataset.label || btn.innerHTML;
         if (btn.dataset.label) {
