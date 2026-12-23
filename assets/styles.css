@@ -4326,5 +4326,5 @@ html { scroll-behavior: auto; }
   color: #fff;
 }
 .product-card .btn-add.is-in-cart:hover { background: #27864C; color: #fff; }
-.product-card .btn-add.is-in-cart b { font-size: 16px; font-weight: 700; }
+.product-card .btn-add.is-in-cart b { font-size: 14px; font-weight: 700; }
 .product-card .btn-add.is-in-cart span { font-size: 16px; font-weight: 400; }
