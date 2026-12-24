@@ -4411,3 +4411,31 @@ html { scroll-behavior: auto; }
   body.has-mobile-bar { padding-bottom: 0; }
   body.has-mobile-bar .toast { bottom: 24px; }
 }
+
+
+/* Cards with whole-card hover: keep title/link colors unchanged on hover */
+.cat-card:hover .cat-card__title,
+.product-card:hover .product-card__title,
+.news-card:hover .news-card__title,
+.article-card:hover .article-card__title,
+.blog-card:hover .blog-card__title,
+.utp-row__card:hover .utp-row__icon--mint + div h3,
+.utp-row__card:hover .utp-row__icon--rose + div h3,
+.utp-row__card:hover .utp-row__icon--sun + div h3 {
+  color: var(--ink);
+}
+
+
+/* Mobile drawer header aligned with site header (line, logo, close button) */
+.drawer__head {
+  height: 69px;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.drawer__head [data-drawer-close] {
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  flex: none;
+}
