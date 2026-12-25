@@ -140,12 +140,6 @@
     modalBody = $('[data-modal-body]', modalRoot);
     modalRoot.addEventListener('click', (e) => {
       if (e.target.closest('[data-modal-dismiss]')) { closeModal(); return; }
-      const demo = e.target.closest('[data-demo-message]');
-      if (demo) {
-        e.preventDefault();
-        toast(demo.dataset.demoMessage || 'Раздел в разработке');
-        return;
-      }
       const switcher = e.target.closest('[data-modal-switch]');
       if (switcher) {
         e.preventDefault();
@@ -201,7 +195,7 @@
         `<div class="credit-info__item">${check}<div><b>Оформление онлайн</b><span>После подтверждения заказа менеджер пришлёт ссылку на оплату в Яндекс Кассе.</span></div></div>` +
         '</div>' +
         '<p class="modal-note">При оформлении заказа выберите способ оплаты «Онлайн-кредит» — менеджер поможет всё оформить.</p>' +
-        '<div class="modal-actions"><button class="btn btn-primary btn-lg btn-block" type="button" data-modal-switch="oneclick">Оформить заявку</button><a class="btn btn-secondary btn-lg btn-block" href="#" data-demo-message="Раздел «Доставка и оплата» в разработке">Условия доставки и оплаты</a></div>';
+        '<div class="modal-actions"><button class="btn btn-primary btn-lg btn-block" type="button" data-modal-switch="oneclick">Оформить заявку</button><a class="btn btn-secondary btn-lg btn-block" href="delivery.html">Условия доставки и оплаты</a></div>';
     }
     if (type === 'review' || type === 'review-photo') {
       const photo = type === 'review-photo';
@@ -1276,7 +1270,7 @@
     };
     const step = () => {
       const first = shelf.firstElementChild;
-      if (shelf.classList.contains('reviews-carousel') && first) {
+      if ((shelf.classList.contains('reviews-carousel') || shelf.classList.contains('cert-slider')) && first) {
         const cardW = first.getBoundingClientRect().width;
         const gap = parseFloat(getComputedStyle(shelf).columnGap || getComputedStyle(shelf).gap) || 0;
         const perView = Math.max(1, Math.round(shelf.clientWidth / (cardW + gap)));
@@ -1970,6 +1964,14 @@
     });
   }
   initProductCardSliders();
+
+  /* ---------- Opt hero banner: assemble animation like the main promo banner ---------- */
+  (function initHeroBannerAnimation() {
+    const heroes = $$('.opt-hero.is-anim, .about-hero.is-anim');
+    if (!heroes.length) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { heroes.forEach((hero) => hero.classList.remove('is-anim')); return; }
+    requestAnimationFrame(() => requestAnimationFrame(() => heroes.forEach((hero) => hero.classList.add('is-active'))));
+  })();
 
   /* ---------- Subtle reveal animation for sections and cards ---------- */
   (function initReveal() {
